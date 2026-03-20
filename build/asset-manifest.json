@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.724ead9f.css",
+    "main.js": "/static/js/main.3c00a259.js",
+    "static/media/mandala.svg": "/static/media/mandala.435d7e4ace791736b40a.svg",
+    "static/media/temple-border.svg": "/static/media/temple-border.e1150084a82e6a2e0d88.svg",
+    "static/media/rangoli-divider.svg": "/static/media/rangoli-divider.0f0325bb51b390287b4a.svg",
+    "index.html": "/index.html",
+    "static/media/lotus.svg": "/static/media/lotus.fa032b95fb283e42ead9.svg",
+    "main.724ead9f.css.map": "/static/css/main.724ead9f.css.map",
+    "main.3c00a259.js.map": "/static/js/main.3c00a259.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.724ead9f.css",
+    "static/js/main.3c00a259.js"
+  ]
+}

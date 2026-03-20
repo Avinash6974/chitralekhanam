@@ -1,0 +1,55 @@
+.wrap{
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.mandala{
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background-image: url("../../assets/patterns/mandala.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.18;
+  filter: blur(0.2px);
+  mix-blend-mode: screen;
+}
+
+.lotus{
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  background-image: url("../../assets/icons/lotus.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.55;
+  filter: drop-shadow(0 12px 30px rgba(0,0,0,0.35));
+}
+
+.one{
+  left: clamp(-140px, -10vw, -70px);
+  top: clamp(-140px, -10vw, -60px);
+}
+.two{
+  right: clamp(-170px, -12vw, -90px);
+  top: clamp(40px, 10vw, 140px);
+  width: 380px;
+  height: 380px;
+  opacity: 0.12;
+}
+.three{
+  left: 68%;
+  bottom: clamp(-38px, -4vw, -18px);
+  transform: translateX(-50%);
+}
+
+@media (max-width: 720px){
+  .two{ display: none; }
+  .mandala{ width: 260px; height: 260px; }
+  .three{ left: 72%; }
+}
+

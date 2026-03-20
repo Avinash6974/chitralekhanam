@@ -1,0 +1,45 @@
+.page{
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 48px) clamp(16px, 3.5vw, 28px) 72px;
+  position: relative;
+}
+
+.header{
+  margin-bottom: 22px;
+  position: relative;
+  padding-top: 10px;
+}
+.header::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 38px;
+  background-image: url("../../assets/patterns/temple-border.svg");
+  background-repeat: repeat-x;
+  background-position: center top;
+  background-size: 600px 40px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.title{
+  font-family: var(--font-serif);
+  letter-spacing: 0.2px;
+  font-weight: 700;
+  font-size: clamp(28px, 3vw, 44px);
+  color: var(--ivory);
+  margin: 0;
+}
+
+.subtitle{
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  max-width: 70ch;
+  line-height: 1.6;
+}
+

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#FFC107" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B1B1B" stop-opacity="0.15"/>
+    </radialGradient>
+  </defs>
+  <g fill="none" stroke="url(#g)" stroke-width="1.5">
+    <circle cx="120" cy="120" r="96"/>
+    <circle cx="120" cy="120" r="72"/>
+    <circle cx="120" cy="120" r="50"/>
+    <circle cx="120" cy="120" r="26"/>
+    <g opacity="0.9">
+      <path d="M120 18c10 22 10 38 0 60c-10-22-10-38 0-60Z" fill="url(#g)" stroke="none"/>
+      <path d="M120 222c10-22 10-38 0-60c-10 22-10 38 0 60Z" fill="url(#g)" stroke="none"/>
+      <path d="M18 120c22-10 38-10 60 0c-22 10-38 10-60 0Z" fill="url(#g)" stroke="none"/>
+      <path d="M222 120c-22-10-38-10-60 0c22 10 38 10 60 0Z" fill="url(#g)" stroke="none"/>
+    </g>
+    <g opacity="0.7">
+      <path d="M120 36l10 18l20 4l-14 14l3 20l-19-10l-19 10l3-20l-14-14l20-4Z" fill="none"/>
+      <path d="M120 204l10-18l20-4l-14-14l3-20l-19 10l-19-10l3 20l-14 14l20 4Z" fill="none"/>
+      <path d="M36 120l18-10l4-20l14 14l20-3l-10 19l10 19l-20-3l-14 14l-4-20Z" fill="none"/>
+      <path d="M204 120l-18-10l-4-20l-14 14l-20-3l10 19l-10 19l20-3l14 14l4-20Z" fill="none"/>
+    </g>
+  </g>
+</svg>
+

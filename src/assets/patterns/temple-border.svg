@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="40" viewBox="0 0 600 40">
+  <rect width="600" height="40" fill="none"/>
+  <g fill="none" stroke="#FFC107" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 30H600"/>
+    <path d="M0 10H600"/>
+    <path d="M12 30V14l10-10l10 10v16"/>
+    <path d="M52 30V14l10-10l10 10v16"/>
+    <path d="M92 30V14l10-10l10 10v16"/>
+    <path d="M132 30V14l10-10l10 10v16"/>
+    <path d="M172 30V14l10-10l10 10v16"/>
+    <path d="M212 30V14l10-10l10 10v16"/>
+    <path d="M252 30V14l10-10l10 10v16"/>
+    <path d="M292 30V14l10-10l10 10v16"/>
+    <path d="M332 30V14l10-10l10 10v16"/>
+    <path d="M372 30V14l10-10l10 10v16"/>
+    <path d="M412 30V14l10-10l10 10v16"/>
+    <path d="M452 30V14l10-10l10 10v16"/>
+    <path d="M492 30V14l10-10l10 10v16"/>
+    <path d="M532 30V14l10-10l10 10v16"/>
+    <path d="M572 30V14l10-10l10 10v16"/>
+  </g>
+</svg>
+
